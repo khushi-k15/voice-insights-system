@@ -1,0 +1,13 @@
+{
+  "summary": "The user contacted the agent because they have been experiencing trouble sleeping and feeling anxious for the past two weeks.",
+  "key_issues": [
+    "trouble sleeping",
+    "feeling anxious"
+  ],
+  "sentiment": "neutral",
+  "risk_flag": {
+    "value": "No",
+    "reason": "The user is reporting common symptoms of anxiety and sleep disturbance that have been ongoing for two weeks, which does not immediately indicate a serious or urgent health/safety concern based solely on the provided conversation."
+  },
+  "urgency": "Medium"
+}
