@@ -1,0 +1,10 @@
+torch
+numpy
+tqdm
+requests
+google-generativeai==0.8.6
+openai-whisper
+numba
+llvmlite
+tiktoken
+more-itertools

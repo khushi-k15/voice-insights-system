@@ -1,0 +1,21 @@
+You are analyzing a transcribed conversation between a healthcare/customer support agent and a user.
+
+Conversation:
+{{conversation}}
+
+Analyze this conversation and return ONLY a valid JSON object (no markdown, no explanation, no code fences) with exactly this structure:
+
+{
+  "summary": "A 1-2 sentence summary of what the user is experiencing and why they contacted the agent",
+  "key_issues": ["short phrase for each distinct issue/concern raised by the user"],
+  "sentiment": "positive, neutral, or negative - reflecting the user's emotional tone",
+  "risk_flag": {
+    "value": "Yes or No",
+    "reason": "one sentence explaining why this is or isn't flagged as a risk, based only on what the user said"
+  }
+}
+
+Rules:
+- Base your answer only on the conversation provided, do not invent details.
+- risk_flag should be "Yes" only if there are signs of serious/urgent health or safety concern, not for mild discomfort.
+- Return raw JSON only, nothing else.

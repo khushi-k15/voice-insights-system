@@ -1,0 +1,8 @@
+{
+  "conversation": [
+    {"speaker": "agent", "text": "Hello, how can I help you today?"},
+    {"speaker": "user", "text": "Hi, I've been having trouble sleeping and feeling anxious."},
+    {"speaker": "agent", "text": "Since when have you been experiencing this?"},
+    {"speaker": "user", "text": "For the last 2 weeks."}
+  ]
+}
